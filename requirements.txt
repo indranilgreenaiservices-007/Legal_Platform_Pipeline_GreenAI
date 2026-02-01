@@ -1,0 +1,15 @@
+# PDF Processing
+PyPDF2>=3.0.0
+reportlab>=4.0.0
+
+# OCR (for scanned PDFs/images)
+pytesseract>=0.3.10
+Pillow>=10.0.0
+
+# AI/NLP
+transformers>=4.30.0
+torch>=2.0.0
+spacy>=3.5.0
+
+# Note: After installing, download spaCy model with:
+# python -m spacy download en_core_web_sm

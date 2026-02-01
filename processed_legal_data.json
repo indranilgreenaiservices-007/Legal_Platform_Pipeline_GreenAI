@@ -1,0 +1,369 @@
+[
+  {
+    "id": "court_judgment_001",
+    "filename": "court_judgment_001.pdf",
+    "domain": "Litigation & Disputes",
+    "content": "Abdul Khader and Others v State of Mysore\nSupreme Court of India\n30 April 1953\nAppeal Crl. 24 of 1952\nJUDGMENT\nThe Judgment was delivered by VIVIAN BOSE, J.\nThis is an appeal against conviction under Section 302 of the Indian Penal Code.\nThe appellants were convicted by the Sessions Judge and sentenced to death.\nThe High Court confirmed the conviction and sentence.\nFACTS OF THE CASE:\nOn the night of 15th January 1951, the deceased Rama Rao was found dead in his house\nat 45 Market Street, Mysore. The prosecution case is that the appellants Abdul Khader,\nMohammed Ali, and Ismail Khan entered the house with intention to commit robbery.\nWhen the deceased resisted, they attacked him with a knife causing fatal injuries.\nEVIDENCE:\n1. Recovery of the murder weapon from the house of the first appellant\n2. Testimony of eye-witness Abdul Rahman who saw the appellants fleeing the scene\n3. Medical evidence showing death due to multiple stab wounds to the chest\n4. Fingerprint evidence linking the appellants to the crime scene\nLEGAL ARGUMENTS:\nThe defense counsel argued that the evidence was circumstantial and insufficient\nfor conviction. However, the prosecution successfully established a clear chain\nof events linking the appellants to the crime.\nCONCLUSION:\nAfter careful consideration of the evidence presented, we find that the prosecution\nhas proved its case beyond reasonable doubt. The conviction under Section 302 IPC\nis upheld. However, considering the age of the appellants (all below 25 years) and\nthe lack of prior criminal record, we reduce the sentence from death to life imprisonment.\nAppeal partly allowed. Sentence modified to life imprisonment.\nDated: 30th April 1953\nSigned: Justice Vivian Bose\nSupreme Court of India",
+    "meta_data": {
+      "case_name": "Abdul Khader and Others v State of Mysore\nSupreme Court of India",
+      "court": "Supreme Court of India",
+      "date": "30 April 1953",
+      "judge": null,
+      "parties": [
+        "Vivian Bose\n",
+        "Abdul Rahman",
+        "Ismail Khan",
+        "Rama Rao",
+        "Mohammed Ali"
+      ],
+      "case_number": "Crl. 24 of 1952",
+      "contract_parties": [],
+      "category": "Litigation & Disputes",
+      "classification_votes": {
+        "Litigation & Disputes": 1
+      },
+      "entities": {
+        "persons": [
+          "Vivian Bose\n",
+          "Abdul Rahman",
+          "Ismail Khan",
+          "Rama Rao",
+          "Mohammed Ali",
+          "Abdul Khader"
+        ],
+        "organizations": [
+          "The High Court",
+          "Mysore\nSupreme Court",
+          "Supreme Court",
+          "45 Market Street"
+        ],
+        "dates": [
+          "30 April 1953",
+          "April 1953",
+          "25 years",
+          "January 1951"
+        ],
+        "locations": [
+          "India"
+        ],
+        "case_numbers": [
+          "Crl. 24 of 1952"
+        ]
+      }
+    },
+    "processing_info": {
+      "processed_at": "2026-02-01T14:09:05.505224",
+      "text_length": 1741,
+      "chunks_analyzed": 1,
+      "entity_count": 16
+    }
+  },
+  {
+    "id": "employment_offer_004",
+    "filename": "employment_offer_004.pdf",
+    "domain": "Employment & Labor",
+    "content": "OFFER LETTER\nQuantumTech Solutions Inc.\n3500 Innovation Way, Suite 200\nSanta Clara, CA 95054\nTel: (408) 555-0100\nDate: March 10, 2024\nMr. Michael Anderson\n123 Oak Street\nSan Francisco, CA 94102\nDear Michael,\nOFFER OF EMPLOYMENT - SENIOR SOFTWARE ENGINEER\nWe are pleased to offer you the position of Senior Software Engineer at\nQuantumTech Solutions Inc. We believe your skills and experience will be\na valuable addition to our team.\nPOSITION DETAILS:\nTitle: Senior Software Engineer\nDepartment: Cloud Infrastructure Engineering\nReports to: Vice President of Engineering\nLocation: Santa Clara, CA (Hybrid - 3 days in office)\nStart Date: April 1, 2024\nRESPONSIBILITIES:\n- Lead development of cloud infrastructure platform and microservices architecture\n- Design and implement scalable distributed systems\n- Mentor junior and mid-level engineers\n- Participate in technical design reviews and architectural decisions\n- Collaborate with product management and other engineering teams\n- Contribute to technical documentation and best practices\nCOMPENSATION AND BENEFITS:\nBase Salary: $175,000 per year, paid semi-monthly ($7,291.67 per pay period)\nSign-on Bonus: $25,000 (payable within 30 days of start date, subject to\none-year clawback provision if employment terminates voluntarily)\nEquity Compensation: 15,000 stock options with an exercise price equal to\n\nfair market value on grant date. Options vest over 4 years with a 1-year\ncliff (25% after year one, then monthly vesting thereafter).\nAnnual Bonus: Eligible for annual performance bonus target of 15% of base\nsalary, based on individual and company performance.\nBenefits Package:\n- Health Insurance: Medical, dental, and vision coverage (company pays 100%\n  of premiums for employee, 75% for dependents)\n- 401(k) Retirement Plan with 4% company match\n- Paid Time Off: 20 days vacation per year plus 10 company holidays\n- Sick Leave: 10 days per year\n- Parental Leave: 16 weeks paid parental leave\n- Professional Development: $3,000 annual budget for conferences and training\n- Remote Work Flexibility: Work from home 2 days per week\n- Commuter Benefits: Pre-tax transit and parking benefits\n- Life Insurance: Company-paid life insurance (2x annual salary)\n- Wellness Programs: Gym membership reimbursement\nEMPLOYMENT TERMS:\nEmployment At-Will: Your employment with QuantumTech Solutions is at-will,\nmeaning either you or the company may terminate employment at any time,\nwith or without cause or advance notice.\nConfidentiality and Proprietary Rights: You will be required to sign our\nstandard Employee Confidentiality and Invention Assignment Agreement.\nNon-Compete: You agree not to work for direct competitors for 12 months\nfollowing termination in the San Francisco Bay Area.\nBackground Check: This offer is contingent upon successful completion of\na background check and verification of your right to work in the United States.\nACCEPTANCE:\nTo accept this offer, please sign and return this letter by March 20, 2024.\nThis offer will expire i...",
+    "meta_data": {
+      "case_name": null,
+      "court": null,
+      "date": "30 days of start date",
+      "judge": null,
+      "parties": [
+        "Michael",
+        "CA",
+        "Jennifer Martinez",
+        "Email",
+        "Michael Anderson"
+      ],
+      "case_number": null,
+      "contract_parties": [],
+      "category": "Employment & Labor",
+      "classification_votes": {
+        "Employment & Labor": 1
+      },
+      "entities": {
+        "persons": [
+          "Michael",
+          "CA",
+          "Jennifer Martinez",
+          "Email",
+          "Michael Anderson",
+          "Background Check"
+        ],
+        "organizations": [
+          "Employee Confidentiality and Invention Assignment Agreement",
+          "Non-Compete:",
+          "Confidentiality and Proprietary Rights:",
+          "QuantumTech Solutions",
+          "OFFER",
+          "OFFER OF EMPLOYMENT - SENIOR SOFTWARE",
+          "QuantumTech Solutions Inc."
+        ],
+        "dates": [
+          "30 days of start date",
+          "semi-monthly",
+          "4 years",
+          "year one",
+          "March 10, 2024",
+          "555-0150",
+          "20 days vacation per year",
+          "CA 95054",
+          "annual",
+          "16 weeks",
+          "April 1, 2024",
+          "Hybrid - 3 days",
+          "10 days",
+          "2 days",
+          "one-year",
+          "CA 94102",
+          "1-year",
+          "March 20, 2024",
+          "12 months",
+          "monthly",
+          "Annual"
+        ],
+        "locations": [
+          "San Francisco",
+          "Oak Street",
+          "Santa Clara",
+          "the United States",
+          "the San Francisco Bay Area"
+        ],
+        "case_numbers": []
+      }
+    },
+    "processing_info": {
+      "processed_at": "2026-02-01T14:09:11.883175",
+      "text_length": 3569,
+      "chunks_analyzed": 1,
+      "entity_count": 39
+    }
+  },
+  {
+    "id": "nda_contract_002",
+    "filename": "nda_contract_002.pdf",
+    "domain": "Transactional & Contracts",
+    "content": "NON-DISCLOSURE AGREEMENT\nThis Non-Disclosure Agreement (the \"Agreement\") is entered into as of January 15, 2024\nBETWEEN:\nTechCorp Innovations Inc.\nA Delaware corporation\nRegistered Office: 1500 Innovation Drive, San Francisco, CA 94102\n(\"Disclosing Party\")\nAND:\nDataSolutions LLC\nA California limited liability company\nRegistered Office: 2800 Tech Boulevard, Los Angeles, CA 90001\n(\"Receiving Party\")\nRECITALS:\nWHEREAS, the Disclosing Party possesses certain confidential and proprietary\ninformation relating to its artificial intelligence software platform, machine\nlearning algorithms, and related business operations;\nWHEREAS, the Receiving Party desires to receive such confidential information\nfor the purpose of evaluating a potential business relationship, partnership,\nor investment opportunity;\nNOW, THEREFORE, in consideration of the mutual covenants and agreements\ncontained herein, and for other good and valuable consideration, the receipt\nand sufficiency of which are hereby acknowledged, the parties agree as follows:\n1. DEFINITION OF CONFIDENTIAL INFORMATION\n\"Confidential Information\" means any data or information that is proprietary\nto the Disclosing Party and not generally known to the public, including but\nnot limited to:\n   (a) Trade secrets, source code, object code, algorithms, and software architecture\n   (b) Business plans, strategies, financial information, and projections\n   (c) Customer lists, supplier information, and pricing data\n   (d) Technical specifications, designs, prototypes, and research data\n   (e) Marketing plans and strategies\n2. OBLIGATIONS OF RECEIVING PARTY\nThe Receiving Party agrees to:\n   (a) Hold and maintain the Confidential Information in strict confidence\n   (b) Not disclose the Confidential Information to any third parties without\n       prior written consent\n\n   (c) Use the Confidential Information solely for the Purpose stated above\n   (d) Protect the Confidential Information with the same degree of care used\n       to protect its own confidential information\n3. EXCLUSIONS FROM CONFIDENTIAL INFORMATION\nConfidential Information does not include information that:\n   (a) Is or becomes publicly available through no breach of this Agreement\n   (b) Was rightfully in Receiving Party's possession prior to disclosure\n   (c) Is independently developed by Receiving Party\n   (d) Is required to be disclosed by law or court order\n4. TERM AND TERMINATION\nThis Agreement shall remain in effect for a period of three (3) years from\nthe date of execution. Upon termination, Receiving Party shall return or\ndestroy all Confidential Information.\n5. REMEDIES\nThe parties acknowledge that monetary damages may be insufficient for breach\nof this Agreement, and the Disclosing Party shall be entitled to seek\ninjunctive relief in addition to all other available remedies.\n6. GOVERNING LAW\nThis Agreement shall be governed by and construed in accordance with the\nlaws of the State of Delaware, without regard to its conflict of law principles.\nIN ...",
+    "meta_data": {
+      "case_name": null,
+      "court": null,
+      "date": "3) years",
+      "judge": null,
+      "parties": [
+        "Maria Garcia",
+        "Robert Chen               Witness",
+        "John Smith",
+        "Sarah Johnson",
+        "Innovation Drive"
+      ],
+      "case_number": null,
+      "contract_parties": [],
+      "category": "Transactional & Contracts",
+      "classification_votes": {
+        "Transactional & Contracts": 1
+      },
+      "entities": {
+        "persons": [
+          "Maria Garcia",
+          "Robert Chen               Witness",
+          "John Smith",
+          "Sarah Johnson",
+          "Innovation Drive"
+        ],
+        "organizations": [
+          "DATASOLUTIONS",
+          "DataSolutions",
+          "Receiving Party",
+          "The Receiving Party",
+          "TechCorp Innovations Inc.",
+          "Confidential Information",
+          "the Confidential Information",
+          "Purpose",
+          "Receiving Party's",
+          "TECHCORP INNOVATIONS INC.",
+          "Disclosing Party",
+          "the State of Delaware",
+          "Registered Office",
+          "the Disclosing Party",
+          "the Receiving Party"
+        ],
+        "dates": [
+          "3) years",
+          "1500",
+          "CA 90001",
+          "January 15, 2024",
+          "CA 94102",
+          "January 15, 2024\n",
+          "January 15, 2024             "
+        ],
+        "locations": [
+          "Los Angeles",
+          "San Francisco",
+          "Delaware",
+          "California"
+        ],
+        "case_numbers": []
+      }
+    },
+    "processing_info": {
+      "processed_at": "2026-02-01T14:09:18.112029",
+      "text_length": 3390,
+      "chunks_analyzed": 1,
+      "entity_count": 31
+    }
+  },
+  {
+    "id": "patent_application_003",
+    "filename": "patent_application_003.pdf",
+    "domain": "Intellectual Property",
+    "content": "UNITED STATES PATENT AND TRADEMARK OFFICE\nAPPLICATION FOR PATENT\nApplication Number: US 2024/123456\nFiling Date: February 1, 2024\nFirst Named Inventor: Dr. Emily Chen\nAdditional Inventors: Dr. Michael Wong, Dr. Sarah Patel\nAssignee: QuantumTech Solutions Inc., Santa Clara, CA\nTITLE: QUANTUM CRYPTOGRAPHY SYSTEM FOR SECURE DATA TRANSMISSION\nABSTRACT\nA quantum cryptography system and method utilizing entangled photon pairs for\nsecure key distribution in data communications. The system comprises a quantum\nrandom number generator, entangled photon source, quantum channel, classical\nauthentication channel, and detection apparatus. The invention provides\ninformation-theoretic security guaranteed by fundamental principles of quantum\nmechanics, making it resistant to computational attacks including those from\nquantum computers.\nBACKGROUND OF THE INVENTION\nField of the Invention:\nThis invention relates generally to cryptographic systems and methods, and more\nparticularly to quantum key distribution systems using quantum mechanical\nprinciples for secure communication.\nDescription of Related Art:\nTraditional public-key cryptography systems rely on computational complexity\nfor security. However, with the advent of quantum computers utilizing Shor's\nalgorithm, many current encryption schemes including RSA and ECC are vulnerable\nto attack. Quantum key distribution (QKD) offers information-theoretic security\nbased on the laws of physics rather than computational assumptions.\nPrior art QKD systems such as BB84 protocol have limitations in transmission\ndistance, key generation rate, and susceptibility to certain side-channel attacks.\nSUMMARY OF THE INVENTION\nThe present invention provides an improved quantum cryptography system that\naddresses the limitations of prior art. The system includes:\n\n1. A quantum photon source generating polarization-entangled photon pairs\n2. A quantum channel for transmitting quantum states over fiber optic cables\n3. A classical channel for public communication and authentication\n4. Single-photon detection and measurement apparatus\n5. Advanced error correction and privacy amplification protocols\nThe invention achieves higher key generation rates, extended transmission\ndistances, and enhanced security against various attack vectors.\nDETAILED DESCRIPTION OF THE INVENTION\nReferring to Figure 1, the quantum cryptography system 100 comprises a\nquantum photon source 110, quantum channel 120, classical channel 130,\ndetector array 140, and control processor 150.\nThe photon source 110 generates entangled photon pairs using spontaneous\nparametric down-conversion (SPDC) in a nonlinear beta barium borate (BBO)\ncrystal. A pump laser at 405nm wavelength produces degenerate photon pairs\nat 810nm wavelength.\nThe quantum channel 120 comprises single-mode optical fibers with low loss\nand dispersion characteristics. Photons are transmitted to remote parties\nAlice and Bob who perform measurements in randomly chosen bases.\nCLAIMS\nWhat is claimed is:\n1. A qu...",
+    "meta_data": {
+      "case_name": null,
+      "court": null,
+      "date": "February 1, 2024",
+      "judge": null,
+      "parties": [
+        "Sarah Patel",
+        "Michael Wong",
+        "Alice",
+        "Emily Chen",
+        "Emily Chen\nAdditional"
+      ],
+      "case_number": "US 2024/123456",
+      "contract_parties": [],
+      "category": "Intellectual Property",
+      "classification_votes": {
+        "Intellectual Property": 1
+      },
+      "entities": {
+        "persons": [
+          "Sarah Patel",
+          "Michael Wong",
+          "Alice",
+          "Emily Chen",
+          "Emily Chen\nAdditional",
+          "DESCRIPTION",
+          "Bob"
+        ],
+        "organizations": [
+          "Filing Date",
+          "QKD",
+          "Quantum",
+          "QuantumTech Solutions Inc.",
+          "RSA",
+          "ECC",
+          "UNITED STATES PATENT AND TRADEMARK OFFICE\nAPPLICATION FOR PATENT\nApplication Number:",
+          "QUANTUM"
+        ],
+        "dates": [
+          "February 1, 2024",
+          "2024/123456"
+        ],
+        "locations": [
+          "US",
+          "Santa Clara"
+        ],
+        "case_numbers": [
+          "US 2024/123456"
+        ]
+      }
+    },
+    "processing_info": {
+      "processed_at": "2026-02-01T14:09:24.264281",
+      "text_length": 4085,
+      "chunks_analyzed": 1,
+      "entity_count": 20
+    }
+  },
+  {
+    "id": "real_estate_lease_005",
+    "filename": "real_estate_lease_005.pdf",
+    "domain": "Real Estate & Property",
+    "content": "COMMERCIAL LEASE AGREEMENT\nThis Commercial Lease Agreement (\"Lease\") is made and entered into on\nJanuary 5, 2024\nBETWEEN:\nLANDLORD:\nMetro Property Holdings LLC\n1500 Market Street, Suite 200\nPhiladelphia, PA 19102\nTax ID: 12-3456789\nContact: Robert Chen, Property Manager\nPhone: (215) 555-0100\nAND:\nTENANT:\nFresh Brew Coffee Company Inc.\nCorporate Headquarters: 100 Main Street\nBoston, MA 02108\nTax ID: 98-7654321\nContact: Amanda Green, CEO\nPhone: (617) 555-0200\nPREMISES:\nAddress: 450 Main Street, Suite 101, Philadelphia, PA 19103\nDescription: Ground floor retail space in the MainStreet Plaza Building\nTotal Area: 2,500 square feet\nPermitted Use: Coffee shop, café, and related food service operations\nLEASE TERMS:\n1. TERM OF LEASE\n   Initial Term: Five (5) years\n   Commencement Date: February 1, 2024\n   Expiration Date: January 31, 2029\n   Renewal Options: Tenant has the option to renew for two (2) additional\n   periods of five (5) years each, upon written notice given at least 180\n   days prior to expiration.\n2. RENT AND PAYMENTS\n\n   Base Rent: $8,000 per month ($96,000 per year)\n   Rate per Square Foot: $3.20 per square foot per month\n   Rent Increases: 3% annual increase on each anniversary of the Commencement Date\n   Year 1: $8,000/month\n   Year 2: $8,240/month\n   Year 3: $8,487/month\n   Year 4: $8,742/month\n   Year 5: $9,004/month\n   Security Deposit: $24,000 (equivalent to three months' base rent)\n   Payment Terms: Rent due on the first day of each month. Late payment\n   after 5 days incurs 5% late fee plus $100 administrative charge.\n3. ADDITIONAL CHARGES\n   Common Area Maintenance (CAM): Tenant's pro-rata share (estimated $1.50/sq ft)\n   Property Taxes: Tenant responsible for proportionate share of increases\n   Insurance: Tenant's pro-rata share of building insurance premiums\n   Utilities: Tenant pays directly for electricity, water, gas, and internet\n4. USE OF PREMISES\n   Permitted Use: The Premises shall be used solely for operating a coffee\n   shop, café, and related food service business including sale of coffee,\n   tea, pastries, sandwiches, and light meals.\n   Prohibited Uses: No use that creates excessive noise, odors, or nuisance.\n   No sale of alcohol without Landlord's written consent. No subleasing to\n   competing businesses.\n5. MAINTENANCE AND REPAIRS\n   Tenant Responsibilities:\n   - Interior maintenance including walls, floors, fixtures, and equipment\n   - HVAC system maintenance and filter replacement\n   - Plumbing fixtures within the Premises\n   - Storefront glass and doors\n   - Interior painting and décor\n   - Pest control within leased space\n   - Daily cleaning and janitorial services\n   Landlord Responsibilities:\n   - Structural repairs to roof, foundation, and exterior walls\n   - Common area maintenance and cleaning\n\n   - Parking lot maintenance and snow removal\n   - Building systems (HVAC, electrical, plumbing main lines)\n   - Exterior painting and building façade\n   - Landscaping and grounds maintenance\n6. IMPROVEMENTS AND A...",
+    "meta_data": {
+      "case_name": null,
+      "court": null,
+      "date": "/month",
+      "judge": null,
+      "parties": [
+        "Robert Chen",
+        "Robert Chen                        Amanda Green",
+        "Tenant",
+        "café",
+        "Lease"
+      ],
+      "case_number": null,
+      "contract_parties": [],
+      "category": "Real Estate & Property",
+      "classification_votes": {
+        "Real Estate & Property": 2
+      },
+      "entities": {
+        "persons": [
+          "Robert Chen",
+          "Robert Chen                        Amanda Green",
+          "Tenant",
+          "café",
+          "Lease",
+          "MAINTENANCE",
+          "Landlord",
+          "LANDLORD"
+        ],
+        "organizations": [
+          "Renewal Options",
+          "Metro Property Holdings LLC        Fresh",
+          "Security Deposit",
+          "ALTERATIONS",
+          "MA 02108\nTax ID",
+          "CAM",
+          "Utilities",
+          "the Commonwealth of Pennsylvania",
+          "Brew Coffee Company Inc.",
+          "Tenant\n   - Abandonment of Premises",
+          "REPAIRS",
+          "Landlord Responsibilities",
+          "Initial Term",
+          "Amanda Green",
+          "PREMISES",
+          "Metro Property",
+          "the Commencement Date"
+        ],
+        "dates": [
+          "/month",
+          "Year 2",
+          "Year 4",
+          "February 1, 2024",
+          "PA 19102",
+          "January 5, 2024             ",
+          "PA 19103",
+          "three months'",
+          "January 31, 2029\n   ",
+          "the first day of each month",
+          "Year 5",
+          "January 5, 2024",
+          "annual",
+          "Year 3",
+          "5) years",
+          "Year 1",
+          "30 days",
+          "10 days",
+          "5 days",
+          "Monday-Sunday"
+        ],
+        "locations": [
+          "Philadelphia",
+          "Pennsylvania",
+          "Premises",
+          "Landlord"
+        ],
+        "case_numbers": []
+      }
+    },
+    "processing_info": {
+      "processed_at": "2026-02-01T14:09:34.582429",
+      "text_length": 5763,
+      "chunks_analyzed": 2,
+      "entity_count": 49
+    }
+  }
+]
